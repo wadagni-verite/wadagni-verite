@@ -2,3 +2,64 @@
 /batonnier/           /batonnier-hounkpatin/            301
 /ordre-avocats-benin  /batonnier-hounkpatin/            301
 /archives-privees/*  /404.html  404!
+
+# Page d'erreur : un vrai code 404 même lorsqu'elle est demandée directement.
+/404.html  /404.html  404!
+
+# Doublons : une seule forme canonique par page (racine : .html ; sections : dossier avec barre finale).
+/index.html  /  301!
+/analyse-absence-lien-balley  /analyse-absence-lien-balley.html  301!
+/analyse-audition-balley-bac  /analyse-audition-balley-bac.html  301!
+/analyse-localisation-testament-par-date  /analyse-localisation-testament-par-date.html  301!
+/cas-pratique-succession-feliho  /cas-pratique-succession-feliho.html  301!
+/jugement-114-2014-parcelle-lot-488-introuvable  /jugement-114-2014-parcelle-lot-488-introuvable.html  301!
+/mentions-legales  /mentions-legales.html  301!
+/apdp/index.html  /apdp/  301!
+/avocat-fade/index.html  /avocat-fade/  301!
+/batonnier-hounkpatin/article-7-1-d-cadhp-delai-raisonnable/index.html  /batonnier-hounkpatin/article-7-1-d-cadhp-delai-raisonnable/  301!
+/batonnier-hounkpatin/brigade-criminelle-reponse-29-avril-2025/index.html  /batonnier-hounkpatin/brigade-criminelle-reponse-29-avril-2025/  301!
+/batonnier-hounkpatin/cas-pratique-convocation-invitation-code-du-numerique/index.html  /batonnier-hounkpatin/cas-pratique-convocation-invitation-code-du-numerique/  301!
+/batonnier-hounkpatin/cas-pratique-enquete-confusions-deontologie/index.html  /batonnier-hounkpatin/cas-pratique-enquete-confusions-deontologie/  301!
+/batonnier-hounkpatin/cas-pratique-plainte-deontologique/index.html  /batonnier-hounkpatin/cas-pratique-plainte-deontologique/  301!
+/batonnier-hounkpatin/decision-rendue-decision-non-recue/index.html  /batonnier-hounkpatin/decision-rendue-decision-non-recue/  301!
+/batonnier-hounkpatin/droit-de-reponse-et-mises-au-point/index.html  /batonnier-hounkpatin/droit-de-reponse-et-mises-au-point/  301!
+/batonnier-hounkpatin/france-benin-meme-jugement-deux-traitements/index.html  /batonnier-hounkpatin/france-benin-meme-jugement-deux-traitements/  301!
+/batonnier-hounkpatin/index.html  /batonnier-hounkpatin/  301!
+/batonnier-hounkpatin/lettre-batonnier-procureur-general-17-mars-2025/index.html  /batonnier-hounkpatin/lettre-batonnier-procureur-general-17-mars-2025/  301!
+/batonnier-hounkpatin/lettres-de-demande-de-communication/index.html  /batonnier-hounkpatin/lettres-de-demande-de-communication/  301!
+/batonnier-hounkpatin/plainte-deontologique-fade-2023/index.html  /batonnier-hounkpatin/plainte-deontologique-fade-2023/  301!
+/batonnier-hounkpatin/qcm-enquete-brigade-criminelle/index.html  /batonnier-hounkpatin/qcm-enquete-brigade-criminelle/  301!
+/batonnier-hounkpatin/questions-frequentes/index.html  /batonnier-hounkpatin/questions-frequentes/  301!
+/batonnier-hounkpatin/recours-contre-le-batonnier-benin-mode-emploi/index.html  /batonnier-hounkpatin/recours-contre-le-batonnier-benin-mode-emploi/  301!
+/batonnier-hounkpatin/recours-cour-constitutionnelle-1471-331-rec-25/index.html  /batonnier-hounkpatin/recours-cour-constitutionnelle-1471-331-rec-25/  301!
+/batonnier-hounkpatin/reglement-uemoa-plainte-contre-un-avocat/index.html  /batonnier-hounkpatin/reglement-uemoa-plainte-contre-un-avocat/  301!
+/batonnier-hounkpatin/sources-et-pieces-verifiables/index.html  /batonnier-hounkpatin/sources-et-pieces-verifiables/  301!
+/brigade-criminelle/index.html  /brigade-criminelle/  301!
+/ministre-justice/index.html  /ministre-justice/  301!
+/plainte-partie-civile/index.html  /plainte-partie-civile/  301!
+
+# Non publiés : outils de travail et lecteurs d'animation (ils restent dans le dépôt).
+/outils/*  /404.html  404!
+/video/apdp/motion.html  /404.html  404!
+/video/audition/motion-voix.html  /404.html  404!
+/video/audition/motion.html  /404.html  404!
+/video/avocat/motion-voix.html  /404.html  404!
+/video/avocat/motion.html  /404.html  404!
+/video/balley/motion-voix.html  /404.html  404!
+/video/balley/motion.html  /404.html  404!
+/video/classement/motion.html  /404.html  404!
+/video/egalite-loi/motion-voix.html  /404.html  404!
+/video/egalite-loi/motion.html  /404.html  404!
+/video/enquete/motion.html  /404.html  404!
+/video/fade/motion.html  /404.html  404!
+/video/jugement/motion-voix.html  /404.html  404!
+/video/jugement/motion.html  /404.html  404!
+/video/mecanique/motion-voix.html  /404.html  404!
+/video/ministre/motion.html  /404.html  404!
+/video/motion.html  /404.html  404!
+/video/partie-civile/motion.html  /404.html  404!
+/video/tiktok-apdp/motion-voix.html  /404.html  404!
+/video/tiktok-apdp/motion.html  /404.html  404!
+/video/tiktok/motion-voix.html  /404.html  404!
+/video/tiktok/motion.html  /404.html  404!
+/video/voix/motion-voix.html  /404.html  404!
