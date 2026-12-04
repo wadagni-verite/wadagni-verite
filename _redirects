@@ -63,3 +63,30 @@
 /video/tiktok/motion-voix.html  /404.html  404!
 /video/tiktok/motion.html  /404.html  404!
 /video/voix/motion-voix.html  /404.html  404!
+
+# Variantes sans extension (Netlify « Pretty URLs ») : le joker n'est accepté qu'en fin de chemin, d'où une règle par lecteur.
+/404  /404.html  404!
+/outils  /404.html  404!
+/video/apdp/motion  /404.html  404!
+/video/audition/motion-voix  /404.html  404!
+/video/audition/motion  /404.html  404!
+/video/avocat/motion-voix  /404.html  404!
+/video/avocat/motion  /404.html  404!
+/video/balley/motion-voix  /404.html  404!
+/video/balley/motion  /404.html  404!
+/video/classement/motion  /404.html  404!
+/video/egalite-loi/motion-voix  /404.html  404!
+/video/egalite-loi/motion  /404.html  404!
+/video/enquete/motion  /404.html  404!
+/video/fade/motion  /404.html  404!
+/video/jugement/motion-voix  /404.html  404!
+/video/jugement/motion  /404.html  404!
+/video/mecanique/motion-voix  /404.html  404!
+/video/ministre/motion  /404.html  404!
+/video/motion  /404.html  404!
+/video/partie-civile/motion  /404.html  404!
+/video/tiktok-apdp/motion-voix  /404.html  404!
+/video/tiktok-apdp/motion  /404.html  404!
+/video/tiktok/motion-voix  /404.html  404!
+/video/tiktok/motion  /404.html  404!
+/video/voix/motion-voix  /404.html  404!
