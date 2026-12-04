@@ -141,3 +141,15 @@
 /video/tiktok/render-voix.js  /404.html  404!
 /video/voix/build_voix.py  /404.html  404!
 /video/voix/render-voix.js  /404.html  404!
+
+# Notes, descriptions, voix-off brute et .pyc sous video/ : non publiés (les sous-titres .srt restent publics : liés depuis les pages).
+/video/avocat/__pycache__/spec_avocat.cpython-311.pyc  /404.html  404!
+/video/classement/README.md  /404.html  404!
+/video/egalite-loi/LISEZ-MOI.md  /404.html  404!
+/video/egalite-loi/description-tiktok.txt  /404.html  404!
+/video/script-motion-design-v2.md  /404.html  404!
+/video/tiktok-apdp/LISEZ-MOI.md  /404.html  404!
+/video/tiktok-apdp/description-tiktok.txt  /404.html  404!
+/video/tiktok/LISEZ-MOI.md  /404.html  404!
+/video/tiktok/description-tiktok.txt  /404.html  404!
+/video/voix/voix-off.wav  /404.html  404!
