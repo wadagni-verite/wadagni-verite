@@ -1,6 +1,6 @@
 ---
 name: pieces-juridiction
-description: Règle absolue pour toute pièce destinée à une juridiction, à une autorité judiciaire ou à une partie adverse (assignation, sommation, requête, bordereau, plainte, demande amiable) : ne jamais flouter, noircir ni occulter une pièce. À lire avant de tamponner, assembler ou verser une pièce.
+description: Règle absolue pour toute pièce destinée à une juridiction, à une autorité judiciaire ou administrative ou à une partie adverse (assignation, sommation, requête, bordereau, plainte, demande amiable) : ne jamais flouter, noircir ni occulter une pièce. À lire avant de tamponner, assembler ou verser une pièce.
 ---
 
 # Pièces destinées à une juridiction : jamais de floutage
@@ -15,7 +15,7 @@ description: Règle absolue pour toute pièce destinée à une juridiction, à u
 Les PDF du dépôt servis par le site (silo, pages publiques) ont été occultés pour la diffusion publique (adresses, téléphones, filiation). Ce sont des **versions de diffusion**, pas des pièces de procédure. Pour une pièce de juridiction, remonter à la **version sans occultation** :
 1. le scan fourni par l'éditeur (dossier d'envois de la session) ;
 2. à défaut, la **première version** du fichier dans l'historique git (`git log --follow -- <fichier>` puis `git show <commit>:<fichier>`) : les occultations ont été ajoutées après coup, souvent à la mi-octobre 2026 ;
-3. à défaut, demander l'original à l'éditeur. Ne jamais livrer la version occultée « faute de mieux » sans le dire.
+3. à défaut, demander l'original à l'éditeur **avant** d'assembler le dossier. Ne jamais livrer la version occultée « faute de mieux », même en la signalant : un dossier judiciaire ou administratif (ANDF, DGI, ministère, CENTIF) ne contient aucune pièce occultée. Le contrôle visuel de chaque pièce (rectangles noirs incorporés à l'image, que le vérificateur ne voit pas) se fait avant toute livraison.
 
 ## Contrôle avant toute remise
 Lancer `python3 -I outils/verifier_pieces_juridiction.py <fichier.pdf> ...` : il signale les aplats noirs opaques vectoriels. Il ne voit pas une occultation incorporée dans l'image : regarder aussi chaque première page (rendu à l'œil).
